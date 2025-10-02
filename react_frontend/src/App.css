@@ -1,0 +1,90 @@
+/* General App Styling */
+body {
+  background-color: #282c34;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+h1 {
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+/* Form Elements */
+textarea {
+  width: 90%;
+  max-width: 500px;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #3c4049;
+  color: white;
+  margin-bottom: 20px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #61dafb;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #61dafb; /* A nice blue color */
+  color: #282c34;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #3a96b3;
+}
+
+button:disabled {
+  background-color: #555;
+  color: #999;
+  cursor: not-allowed;
+}
+
+/* Result Display */
+.result {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #3c4049;
+  min-width: 300px;
+}
+
+.result h2 {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: 600;
+}
+
+.result p {
+  margin: 5px 0 0;
+  font-size: 0.9em;
+  color: #aaa;
+}
